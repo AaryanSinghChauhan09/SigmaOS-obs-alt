@@ -1,6 +1,6 @@
 ---
 name: sigmaos-obs-alt-maintenance
-description: Maintain SigmaOS-obs-alt (system): SigmaOS integration for GPU Screen Recorder: package management, config deployment, and CLI helpers.
+description: "Maintain SigmaOS-obs-alt (system): SigmaOS integration for GPU Screen Recorder: package management, config deployment, and CLI helpers."
 ---
 
 # SigmaOS-obs-alt Maintenance & Parity Skill
